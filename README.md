@@ -1,6 +1,6 @@
 <h1 align="center">CCM-Nav</h1>
 
-<p align="center"><strong>Cell-Inspired Cognitive Map Modeling for Navigation and Exploration</strong></p>
+<p align="center"><strong>Cell-Inspired Cognitive Mapping for Goal-Directed Navigation in Unknown Environments</strong></p>
 
 <p align="center">Turning partial observations and spatial experience into knowledge for action.</p>
 
