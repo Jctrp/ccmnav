@@ -15,6 +15,9 @@
   <img src="github/framework.png" alt="CCM-Nav: cognitive map maintenance, differentiable cell interaction and memory readout, and waypoint selection" width="100%">
 </p>
 
+##📢 Updates
+[x] [8 December 2026] We added a simulation demo for CCM-Nav. The Gazebo environment is based on OpenStreetMap (OSM) data from a real campus. It features a Unitree Go2 robot controlled by a reinforcement learning (RL) framework, along with interactive vehicle models and moving cylinders that represent pedestrians.
+
 ## Overview
 
 **CCM-Nav is a cell-inspired cognitive map modeling method for goal-directed navigation and autonomous exploration in unknown environments.** It combines local spatial encoding with persistent place and route memory, and learns how spatial cues interact and how stored knowledge is retrieved for action evaluation.
@@ -111,3 +114,6 @@ Reported travel-distance comparison on the same **100 unseen test maps** and sta
 CCM-Nav achieves a **100% navigation success rate**, with **6.7% shorter mean travel distance** than CogniPlan. The reported overall inference comparison gives a **2.4× speedup**.
 
 Baseline travel-distance statistics follow the published [CogniPlan comparison](https://proceedings.mlr.press/v305/wang25d.html). 
+
+## Gazebo Demo
+In the simulation, CCM-Nav serves as the high-level decision maker and selects the next waypoint as a subgoal. The low-level planning and control module combines pedestrian detection, trajectory prediction based on a previous work ([MHTraj](https://github.com/iRobotVision/socialea-human)), and dynamic motion planning to guide the robot to the subgoal. Each time the robot reaches a subgoal, CCM-Nav selects the next one in real time. This process repeats until the robot reaches its final destination.
