@@ -73,7 +73,7 @@ Grid-cell geometry, boundary information, movement direction, and place history 
   </tr>
 </table>
 
-The animations show m6.3 training trajectories and their spatial diagnostics. Click an animation to inspect it at full resolution. Media provenance is recorded in [assets.json](github/assets.json).
+The animations show the latest training trajectories and their spatial diagnostics. Click an animation to inspect it at full resolution. 
 
 </details>
 
