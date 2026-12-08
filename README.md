@@ -17,7 +17,7 @@
 </p>
 
 ## 📢Updates
-- [x] [8 December 2026] We added a simulation demo for CCM-Nav. The Gazebo environment is based on OpenStreetMap (OSM) data from a real campus. It features a Unitree Go2 robot with an RL locomotion controller, along with interactive vehicle models and moving cylinders that represent pedestrians. [Watch the Gazebo demo](#gazebo-demo).
+- [x] [8 December 2026] We added a simulation demo for CCM-Nav. The Gazebo environment is based on OpenStreetMap (OSM) data from a real campus. It features a Unitree Go2 robot with an RL locomotion controller, along with interactive vehicle models and moving cylinders that represent pedestrians.
 
 ## Overview
 
