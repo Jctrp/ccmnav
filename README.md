@@ -9,7 +9,7 @@
   <a href="#navigation-demos">Navigation Demos</a> ·
   <a href="#real-world-demos">Real-World Demos</a> ·
   <a href="#results">Results</a> .
-  <a href="#Gazebo Demo">Gazebo</a>
+  <a href="#Gazebo-Demo">Gazebo</a>
 </p>
 
 <p align="center">
