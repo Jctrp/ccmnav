@@ -17,7 +17,7 @@
 </p>
 
 ## 📢Updates
-- [x] [8 December 2026] We added a simulation demo for CCM-Nav. The Gazebo environment is based on OpenStreetMap (OSM) data from a real campus. It features a Unitree Go2 robot with an RL locomotion controller, along with interactive vehicle models and moving cylinders that represent pedestrians.
+- [x] [8 December 2026] We added a simulation demo for CCM-Nav. The Gazebo environment is based on OpenStreetMap (OSM) data from a real campus. It features a Unitree Go2 robot with an RL locomotion controller, along with interactive vehicle models and moving cylinders that represent pedestrians. [Watch the Gazebo demo](#gazebo-demo).
 
 ## Overview
 
@@ -118,10 +118,16 @@ Baseline travel-distance statistics follow the published [CogniPlan comparison](
 
 ## Gazebo Demo
 
-The default campus mission sends the Unitree Go2 from the West Gate toward the South Gate along a planned route of about 663 m. The replay shows the departure, an encounter with a crossing pedestrian, and the arrival at the first two waypoints.
+The default campus mission sends the Unitree Go2 from the West Gate toward the South Gate along a planned route of about 663 m. The replay shows the robot leaving the West Gate and navigating among pedestrians along the campus route.
 
 <p align="center">
-  <a href="github/bjtu-gazebo-demo-2.gif"><img src="github/gazebo-demo-2.gif" alt="Go2 reaching its first two campus waypoints, with the Gazebo scene on the left and RViz perception and planning on the right" width="832"></a>
+  <a href="github/sim_demo3.gif"><img src="github/sim_demo3.gif" alt="Go2 navigating among pedestrians on campus, with the Gazebo scene on the left and RViz perception and planning on the right" width="832"></a>
 </p>
 
-CCM-Nav selects the next waypoint as a subgoal each time the robot reaches its current one. Safe-Nav tracks moving objects, uses [MHTraj](https://github.com/iRobotVision/socialea-human) to forecast their trajectories, and adjusts the local path. The simulated pedestrians respond to the robot's position and motion by waiting, resuming a crossing, or detouring when space permits. In RViz, the orange marker indicates the active waypoint. 
+CCM-Nav selects the next waypoint as a subgoal each time the robot reaches its current one. Safe-Nav tracks moving objects, uses MHTraj to forecast their trajectories, and adjusts the local path. The simulated pedestrians respond to the robot's position and motion by waiting, resuming a crossing, or detouring when space permits. In RViz, the orange marker indicates the active waypoint. [MHTraj trajectory prediction](https://github.com/iRobotVision/socialea-human)
+
+We also evaluated dynamic navigation in simulation under a strict Dijkstra route constraint. In this setting, CCM-Nav selects waypoints only near the global path computed by Dijkstra to support safe navigation in human-centered environments.
+
+<p align="center">
+  <a href="github/bjtu-gazebo-demo-2.gif"><img src="github/bjtu-gazebo-demo-2.gif" alt="Go2 reaching its first two campus waypoints under a Dijkstra route constraint" width="832"></a>
+</p>
