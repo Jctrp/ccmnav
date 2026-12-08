@@ -15,7 +15,7 @@
   <img src="github/framework.png" alt="CCM-Nav: cognitive map maintenance, differentiable cell interaction and memory readout, and waypoint selection" width="100%">
 </p>
 
-##📢 Updates
+## 📢Updates
 [x] [8 December 2026] We added a simulation demo for CCM-Nav. The Gazebo environment is based on OpenStreetMap (OSM) data from a real campus. It features a Unitree Go2 robot controlled by a reinforcement learning (RL) framework, along with interactive vehicle models and moving cylinders that represent pedestrians.
 
 ## Overview
