@@ -129,5 +129,5 @@ CCM-Nav selects the next waypoint as a subgoal each time the robot reaches its c
 We also evaluated dynamic navigation in simulation under a strict Dijkstra route constraint. In this setting, CCM-Nav selects waypoints only near the global path computed by Dijkstra to support safe navigation in human-centered environments.
 
 <p align="center">
-  <a href="github/bjtu-gazebo-demo-2.gif"><img src="github/bjtu-gazebo-demo-2.gif" alt="Go2 reaching its first two campus waypoints under a Dijkstra route constraint" width="832"></a>
+  <a href="github/bjtu-gazebo-demo-2.gif"><img src="github/gazebo-demo-2.gif" alt="Go2 reaching its first two campus waypoints under a Dijkstra route constraint" width="832"></a>
 </p>
