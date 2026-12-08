@@ -121,7 +121,7 @@ Baseline travel-distance statistics follow the published [CogniPlan comparison](
 The default campus mission sends the Unitree Go2 from the West Gate toward the South Gate along a planned route of about 663 m. The replay shows the departure, an encounter with a crossing pedestrian, and the arrival at the first two waypoints.
 
 <p align="center">
-  <a href="github/bjtu-gazebo-demo-2.gif"><img src="github/bjtu-gazebo-demo-2.gif" alt="Go2 reaching its first two campus waypoints, with the Gazebo scene on the left and RViz perception and planning on the right" width="832"></a>
+  <a href="github/bjtu-gazebo-demo-2.gif"><img src="github/gazebo-demo-2.gif" alt="Go2 reaching its first two campus waypoints, with the Gazebo scene on the left and RViz perception and planning on the right" width="832"></a>
 </p>
 
 CCM-Nav selects the next waypoint as a subgoal each time the robot reaches its current one. Safe-Nav tracks moving objects, uses MHTraj to forecast their trajectories, and adjusts the local path. The simulated pedestrians respond to the robot's position and motion by waiting, resuming a crossing, or detouring when space permits. In RViz, the orange marker indicates the active waypoint. [MHTraj trajectory prediction](https://github.com/iRobotVision/socialea-human)
