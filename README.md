@@ -57,7 +57,7 @@ Grid-cell geometry, boundary information, movement direction, and place history 
   <img src="github/navigation_process.png" alt="Three illustrative navigation sequences from initial observation through intermediate navigation to goal arrival" width="100%">
 </p>
 
-**Observed space expands, the local graph follows the robot, and the executed trajectory connects start to goal.** These illustrative sequences come from V2 training rollouts; benchmark results are reported separately below.
+**Observed space expands, the local graph follows the robot, and the executed trajectory connects start to goal.** These illustrative sequences come from training rollouts; benchmark results are reported separately below.
 
 <details>
 <summary><strong>Animated training rollouts with cell and memory diagnostics</strong></summary>
