@@ -145,4 +145,4 @@ On an outdoor access road, a pedestrian walks back and forth across the path of 
 
 The **outdoor footage on the left** and the **RViz view on the right** are synchronized and play at 2× speed. The pedestrian’s face is obscured for privacy.
 
-FAST-LIO estimates the robot’s pose from LiDAR and IMU data. **CCM-Nav selects the next waypoint** (orange sphere). The local planner uses the pedestrian’s tracked position (green box) and predicted trajectories (cyan lines) to update the robot’s path.
+[FAST-LIO](https://github.com/hku-mars/FAST_LIO) estimates the robot’s pose from LiDAR and IMU data. **CCM-Nav selects the next waypoint** (orange sphere). The local planner uses the pedestrian’s tracked position (green box) and predicted trajectories (cyan lines) to update the robot’s path.
