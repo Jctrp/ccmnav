@@ -20,7 +20,7 @@
 
 ## 📢 Updates
 
-- [x] [18 December 2026] Our new [multi-goal navigation GIF](#real-world-demo-multi-goal-long-range-navigation) shows how CCM-Nav updates its waypoints as an operator changes the Go2’s destination during a long outdoor run.
+- [x] [18 December 2026] Our new [long-range navigation demo](#real-world-demo-multi-goal-long-range-navigation) shows how CCM-Nav updates its waypoints as an operator changes the Go2’s destination during a long outdoor run.
 - [x] [14 December 2026] We added a [real-world demo](#real-world-demo-interacting-with-moving-pedestrians) showing how CCM-Nav performs as the waypoint planner in a dynamic navigation system. A Unitree Go2 adjusts its course as a pedestrian repeatedly crosses its path, then passes when the way is clear.
 - [x] [8 December 2026] We added some simulation demos for CCM-Nav. The Gazebo environment is based on OpenStreetMap (OSM) data from a real campus. It features a Unitree Go2 robot with an RL locomotion controller, along with interactive vehicle models and moving cylinders that represent pedestrians.
 - [ ] Release the code for all versions of CCM-Nav.
