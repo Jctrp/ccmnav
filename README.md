@@ -16,10 +16,11 @@
   <img src="github/framework.png" alt="CCM-Nav: cognitive map maintenance, differentiable cell interaction and memory readout, and waypoint selection" width="100%">
 </p>
 
-## 📢Updates
+## 📢 Updates
+
+- [x] [18 December 2026] We added a [pedestrian avoidance stress test](#pedestrian-avoidance-stress-test) with synchronized footage of a Unitree Go2 and its RViz display.
 - [x] [8 December 2026] We added some simulation demos for CCM-Nav. The Gazebo environment is based on OpenStreetMap (OSM) data from a real campus. It features a Unitree Go2 robot with an RL locomotion controller, along with interactive vehicle models and moving cylinders that represent pedestrians.
-- [ ] Real-world social navigation demos.
-- [ ] The code of all version for this work is published.
+- [ ] Release the code for all versions of CCM-Nav.
 
 ## Overview
 
@@ -98,6 +99,17 @@ The same simulation-trained CCM-Nav navigation policy is deployed in previously 
   </tr>
 </table>
 
+### Pedestrian Avoidance Stress Test
+
+A pedestrian walks back and forth across the path of a Unitree Go2 on an outdoor access road. In the first clip, the Go2 changes direction as the pedestrian doubles back. In the second, the robot passes the pedestrian and steps over the speed bump.
+
+<p align="center">
+  <a href="github/real_world_pedestrian_avoidance.gif"><img src="github/real_world_pedestrian_avoidance.gif" alt="A pedestrian crosses in front of the Go2 on the left. The synchronized RViz view on the right shows the tracked pedestrian, predicted motion, and the robot’s next waypoint." width="900"></a>
+</p>
+
+The **outdoor footage on the left** and the **RViz view on the right** are synchronized and play at 2× speed. The pedestrian’s face is obscured for privacy.
+
+FAST-LIO estimates the robot’s pose from LiDAR and IMU data. CCM-Nav selects the next waypoint (orange sphere), and the local planner updates the robot’s path as the pedestrian moves. The green box marks the tracked pedestrian, and the cyan lines show predicted trajectories.
 
 ## Results
 
@@ -131,5 +143,5 @@ CCM-Nav selects the next waypoint as a subgoal each time the robot reaches its c
 We also evaluated dynamic navigation in simulation under a strict Dijkstra route constraint. In this setting, CCM-Nav selects waypoints only near the global path computed by Dijkstra to support safe navigation in human-centered environments.
 
 <p align="center">
-  <a href="github/bjtu-gazebo-demo-2.gif"><img src="github/gazebo-demo-2.gif" alt="Go2 reaching its first two campus waypoints under a Dijkstra route constraint" width="832"></a>
+  <a href="github/gazebo-demo-2.gif"><img src="github/gazebo-demo-2.gif" alt="Go2 reaching its first two campus waypoints under a Dijkstra route constraint" width="832"></a>
 </p>
