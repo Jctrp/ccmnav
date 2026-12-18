@@ -9,7 +9,8 @@
   <a href="#navigation-demos">Navigation Demos</a> ·
   <a href="#real-world-demos">Real-World Demos</a> ·
   <a href="#results">Results</a> ·
-  <a href="#gazebo-demo">Gazebo</a>
+  <a href="#gazebo-demo">Gazebo</a> ·
+  <a href="#real-world-demo-interacting-with-moving-pedestrians">Pedestrian Interaction</a>
 </p>
 
 <p align="center">
@@ -18,7 +19,7 @@
 
 ## 📢 Updates
 
-- [x] [18 December 2026] We added a [pedestrian avoidance stress test](#pedestrian-avoidance-stress-test) with synchronized footage of a Unitree Go2 and its RViz display.
+- [x] [18 December 2026] We added a [real-world demo](#real-world-demo-interacting-with-moving-pedestrians) showing how CCM-Nav performs as the waypoint planner in a dynamic navigation system. A Unitree Go2 adjusts its course as a pedestrian repeatedly crosses its path, then passes when the way is clear.
 - [x] [8 December 2026] We added some simulation demos for CCM-Nav. The Gazebo environment is based on OpenStreetMap (OSM) data from a real campus. It features a Unitree Go2 robot with an RL locomotion controller, along with interactive vehicle models and moving cylinders that represent pedestrians.
 - [ ] Release the code for all versions of CCM-Nav.
 
@@ -99,18 +100,6 @@ The same simulation-trained CCM-Nav navigation policy is deployed in previously 
   </tr>
 </table>
 
-### Pedestrian Avoidance Stress Test
-
-A pedestrian walks back and forth across the path of a Unitree Go2 on an outdoor access road. In the first clip, the Go2 changes direction as the pedestrian doubles back. In the second, the robot passes the pedestrian and steps over the speed bump.
-
-<p align="center">
-  <a href="github/real_world_pedestrian_avoidance.gif"><img src="github/real_world_pedestrian_avoidance.gif" alt="A pedestrian crosses in front of the Go2 on the left. The synchronized RViz view on the right shows the tracked pedestrian, predicted motion, and the robot’s next waypoint." width="900"></a>
-</p>
-
-The **outdoor footage on the left** and the **RViz view on the right** are synchronized and play at 2× speed. The pedestrian’s face is obscured for privacy.
-
-FAST-LIO estimates the robot’s pose from LiDAR and IMU data. CCM-Nav selects the next waypoint (orange sphere), and the local planner updates the robot’s path as the pedestrian moves. The green box marks the tracked pedestrian, and the cyan lines show predicted trajectories.
-
 ## Results
 
 ### Goal-Directed Navigation
@@ -145,3 +134,15 @@ We also evaluated dynamic navigation in simulation under a strict Dijkstra route
 <p align="center">
   <a href="github/gazebo-demo-2.gif"><img src="github/gazebo-demo-2.gif" alt="Go2 reaching its first two campus waypoints under a Dijkstra route constraint" width="832"></a>
 </p>
+
+## Real-World Demo: Interacting with Moving Pedestrians
+
+On an outdoor access road, a pedestrian walks back and forth across the path of a Unitree Go2. In the first clip, the Go2 changes direction as the pedestrian doubles back. In the second, the robot passes the pedestrian and steps over the speed bump.
+
+<p align="center">
+  <a href="github/real_world_pedestrian_avoidance.gif"><img src="github/real_world_pedestrian_avoidance.gif" alt="A pedestrian crosses in front of the Go2 on the left. The synchronized RViz view on the right shows the tracked pedestrian, predicted motion, and the robot’s next waypoint." width="900"></a>
+</p>
+
+The **outdoor footage on the left** and the **RViz view on the right** are synchronized and play at 2× speed. The pedestrian’s face is obscured for privacy.
+
+FAST-LIO estimates the robot’s pose from LiDAR and IMU data. **CCM-Nav selects the next waypoint** (orange sphere). The local planner uses the pedestrian’s tracked position (green box) and predicted trajectories (cyan lines) to update the robot’s path.
