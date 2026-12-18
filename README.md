@@ -20,7 +20,7 @@
 
 ## 📢 Updates
 
-- [x] [18 December 2026] We added a [long-range outdoor navigation demo](#real-world-demo-multi-goal-long-range-navigation) to test how CCM-Nav responds when an operator changes the destination repeatedly during a single run.
+- [x] [18 December 2026] Our new [multi-goal navigation GIF](#real-world-demo-multi-goal-long-range-navigation) shows how CCM-Nav updates its waypoints as an operator changes the Go2’s destination during a long outdoor run.
 - [x] [14 December 2026] We added a [real-world demo](#real-world-demo-interacting-with-moving-pedestrians) showing how CCM-Nav performs as the waypoint planner in a dynamic navigation system. A Unitree Go2 adjusts its course as a pedestrian repeatedly crosses its path, then passes when the way is clear.
 - [x] [8 December 2026] We added some simulation demos for CCM-Nav. The Gazebo environment is based on OpenStreetMap (OSM) data from a real campus. It features a Unitree Go2 robot with an RL locomotion controller, along with interactive vehicle models and moving cylinders that represent pedestrians.
 - [ ] Release the code for all versions of CCM-Nav.
@@ -102,6 +102,8 @@ The same simulation-trained CCM-Nav navigation policy is deployed in previously 
   </tr>
 </table>
 
+Two more outdoor tests show how the Go2 responds to [a pedestrian crossing its path](#real-world-demo-interacting-with-moving-pedestrians) and [repeated changes of destination](#real-world-demo-multi-goal-long-range-navigation).
+
 ## Results
 
 ### Goal-Directed Navigation
@@ -151,12 +153,14 @@ FAST-LIO estimates the robot’s pose from LiDAR and IMU data. **CCM-Nav selects
 
 ## Real-World Demo: Multi-Goal Long-Range Navigation
 
-We tested how the Unitree Go2 responds to changing destinations during a long outdoor run. An operator used **2D Nav Goal** in RViz to set each destination, sometimes while the robot was still moving toward the previous one. The pink ring marks the operator’s goal. The orange sphere marks the next waypoint selected by CCM-Nav.
+We tested whether the Unitree Go2 could adapt to repeated changes of destination during a single outdoor run. Using **2D Nav Goal** in RViz, the operator switched from **Goal 02 to Goal 03** while the Go2 was still moving.
 
 <p align="center">
-  <a href="github/real_world_multi_goal_navigation.mp4"><img src="github/real_world_multi_goal_navigation.jpg" alt="A Unitree Go2 rounds a building corner on the left. RViz shows the surrounding point cloud and Goal 04 on the right." width="900"></a>
+  <a href="github/real_world_multi_goal_navigation.gif"><img src="github/real_world_multi_goal_navigation.gif" alt="The Go2 changes course outdoors as the operator sets new goals. RViz shows the goal and the next CCM-Nav waypoint on the right." width="720"></a>
   <br>
-  <a href="github/real_world_multi_goal_navigation.mp4"><strong>View or download the MP4</strong></a> · 47.2 seconds · 6× playback
+  <a href="github/real_world_multi_goal_navigation.gif">Open GIF</a> · 8.66 MB · 47.2 seconds · 6× playback
 </p>
 
-At **00:07.7** in the video, the operator switches from Goal 02 to Goal 03 while the Go2 is moving. At **00:27.1**, RViz reports that the robot has reached Goal 05. The clip ends with Goal 09 still active. During gaps in the outdoor footage, the video shows the RViz map and mission status alone.
+The **outdoor footage on the left** shows the Go2’s motion. In the **RViz view on the right**, the pink ring marks the operator’s destination and the orange sphere marks the next waypoint selected by CCM-Nav. During gaps in the outdoor footage, the GIF shows RViz alone.
+
+The status bar shows the Go2 reaching Goal 05. Goal 09 is still active when the clip ends.
