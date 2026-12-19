@@ -158,7 +158,7 @@ We tested whether the Unitree Go2 could adapt to repeated changes of destination
 <p align="center">
   <a href="github/real_world_multi_goal_navigation.gif"><img src="github/real_world_multi_goal_navigation.gif" alt="The Go2 changes course outdoors as the operator sets new goals. RViz shows the goal and the next CCM-Nav waypoint on the right." width="720"></a>
   <br>
-  <a href="github/real_world_multi_goal_navigation.gif">Open GIF</a> · 8.66 MB · 47.2 seconds · 6× playback
+  <a href="github/real_world_multi_goal_navigation.gif">Open GIF</a> 
 </p>
 
 The **outdoor footage on the left** shows the Go2’s motion. In the **RViz view on the right**, the pink ring marks the operator’s destination and the orange sphere marks the next waypoint selected by CCM-Nav. During gaps in the outdoor footage, the GIF shows RViz alone.
