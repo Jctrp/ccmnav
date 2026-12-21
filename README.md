@@ -102,7 +102,6 @@ The same simulation-trained CCM-Nav navigation policy is deployed in previously 
   </tr>
 </table>
 
-Two more outdoor tests show how the Go2 responds to [a pedestrian crossing its path](#real-world-demo-interacting-with-moving-pedestrians) and [repeated changes of destination](#real-world-demo-multi-goal-long-range-navigation).
 
 ## Results
 
@@ -163,4 +162,3 @@ We tested whether the Unitree Go2 could adapt to repeated changes of destination
 
 The **outdoor footage on the left** shows the Go2’s motion. In the **RViz view on the right**, the pink ring marks the operator’s destination and the orange sphere marks the next waypoint selected by CCM-Nav. During gaps in the outdoor footage, the GIF shows RViz alone.
 
-The status bar shows the Go2 reaching Goal 05. Goal 09 is still active when the clip ends.
